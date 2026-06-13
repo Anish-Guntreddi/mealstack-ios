@@ -1,0 +1,635 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08F06AF4325CB7FE51941A39 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B4D713A0B0E0A8FD58D0F3AB /* Assets.xcassets */; };
+		090B0326117F3B53ED986983 /* MealReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFB805C233DF15D22064576D /* MealReminders.swift */; };
+		09FC4DA4FAF85959143EAB96 /* GroceryEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7212FC14BA28E248D33B6ED8 /* GroceryEngineTests.swift */; };
+		0D1802774DCCE9673030078B /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7771D8D371D1146079C421CC /* RecipeDetailView.swift */; };
+		2C557082E85A6385E5C5D232 /* CookingModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B15A34DC13DADF6CFF82CD3B /* CookingModeView.swift */; };
+		3149CFBC7D7E88E701E2577F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AE2072FBC7F911692CAF82A /* Models.swift */; };
+		335BDB2EDB304D0DBCCAA8BD /* GroceryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9957343E7D48FB0965718134 /* GroceryListView.swift */; };
+		5E1FA964194A8DFF14A4B8E5 /* ScreenshotTour.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5EFF05FA9E81C30CA538A81 /* ScreenshotTour.swift */; };
+		69EC80D821BA7217307FA6FA /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0549BCA0E7BC579EE7F00EE5 /* Store.swift */; };
+		71065BB5FA1F0A7B48688E0F /* PantryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BC7609E3BF64C154F60A0BB /* PantryView.swift */; };
+		79FB2468683EA356585B3B64 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 593A75ED92CA541A504031C3 /* RootView.swift */; };
+		87575CAB176920368FA51F7D /* RecipeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E29A6F83E6202107E4D69349 /* RecipeListView.swift */; };
+		AA74EFF7BFDEA5CFEC5311C6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8070C9212CB0F0419C2884F /* ContentView.swift */; };
+		B1180AA7EB1073DF3C7F99A6 /* MealStackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20555E7C1A2F2084B943937 /* MealStackApp.swift */; };
+		BC7B0E7A11AB40DAD22F3EEC /* GroceryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB76C66AE0C3577EF5A5F41 /* GroceryEngine.swift */; };
+		CE176D1A69CC3B1DA2920DFF /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4CEB745211A444B49458A75 /* SeedData.swift */; };
+		D03087577A7575910733C632 /* SmokeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 798CD1EE38E631652CD43E74 /* SmokeUITests.swift */; };
+		DD7CA53F8A54B3D31377DEE8 /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 805F0D29C4CFD5BEF74A67FF /* PlannerView.swift */; };
+		F844002EF63BC020E00AE987 /* RecipeFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B7216FEDF698EA13B8DB9BA /* RecipeFormView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		792E84CC2AEE865ACB346D5C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7D2CC15015F738FEF04E8597 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0B8950A33B41333876C53F4B;
+			remoteInfo = MealStack;
+		};
+		F4E29636249DEA62FCBAA007 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7D2CC15015F738FEF04E8597 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0B8950A33B41333876C53F4B;
+			remoteInfo = MealStack;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0549BCA0E7BC579EE7F00EE5 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		0B7216FEDF698EA13B8DB9BA /* RecipeFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeFormView.swift; sourceTree = "<group>"; };
+		4FB76C66AE0C3577EF5A5F41 /* GroceryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryEngine.swift; sourceTree = "<group>"; };
+		55DBE5AA7336DACA318F4F1C /* MealStackTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MealStackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		593A75ED92CA541A504031C3 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		5BC7609E3BF64C154F60A0BB /* PantryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantryView.swift; sourceTree = "<group>"; };
+		6E3FEEFA9F96FC6E12D2EF35 /* MealStackUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MealStackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7212FC14BA28E248D33B6ED8 /* GroceryEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryEngineTests.swift; sourceTree = "<group>"; };
+		7771D8D371D1146079C421CC /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		798CD1EE38E631652CD43E74 /* SmokeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeUITests.swift; sourceTree = "<group>"; };
+		805F0D29C4CFD5BEF74A67FF /* PlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerView.swift; sourceTree = "<group>"; };
+		889B88D33C1A3B093E9E2031 /* MealStack.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MealStack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9957343E7D48FB0965718134 /* GroceryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryListView.swift; sourceTree = "<group>"; };
+		9AE2072FBC7F911692CAF82A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B15A34DC13DADF6CFF82CD3B /* CookingModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookingModeView.swift; sourceTree = "<group>"; };
+		B4D713A0B0E0A8FD58D0F3AB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C4CEB745211A444B49458A75 /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		E20555E7C1A2F2084B943937 /* MealStackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealStackApp.swift; sourceTree = "<group>"; };
+		E29A6F83E6202107E4D69349 /* RecipeListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeListView.swift; sourceTree = "<group>"; };
+		E8070C9212CB0F0419C2884F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F5EFF05FA9E81C30CA538A81 /* ScreenshotTour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTour.swift; sourceTree = "<group>"; };
+		FFB805C233DF15D22064576D /* MealReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealReminders.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		20A6961D88D9529FB72D2E3C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9AE2072FBC7F911692CAF82A /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		22F77B7F0DBCC183771090A0 /* MealStackTests */ = {
+			isa = PBXGroup;
+			children = (
+				7212FC14BA28E248D33B6ED8 /* GroceryEngineTests.swift */,
+			);
+			path = MealStackTests;
+			sourceTree = "<group>";
+		};
+		4C95ADE786F8C444D76B2452 /* Planner */ = {
+			isa = PBXGroup;
+			children = (
+				805F0D29C4CFD5BEF74A67FF /* PlannerView.swift */,
+			);
+			path = Planner;
+			sourceTree = "<group>";
+		};
+		4D2C1C85062EB30A9F0B7C34 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				4FB76C66AE0C3577EF5A5F41 /* GroceryEngine.swift */,
+				FFB805C233DF15D22064576D /* MealReminders.swift */,
+				C4CEB745211A444B49458A75 /* SeedData.swift */,
+				0549BCA0E7BC579EE7F00EE5 /* Store.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		5383E54AEDC94916A42A21E1 /* Pantry */ = {
+			isa = PBXGroup;
+			children = (
+				5BC7609E3BF64C154F60A0BB /* PantryView.swift */,
+			);
+			path = Pantry;
+			sourceTree = "<group>";
+		};
+		5A63D72EC8A1DF29FFB466CC /* Recipes */ = {
+			isa = PBXGroup;
+			children = (
+				B15A34DC13DADF6CFF82CD3B /* CookingModeView.swift */,
+				7771D8D371D1146079C421CC /* RecipeDetailView.swift */,
+				0B7216FEDF698EA13B8DB9BA /* RecipeFormView.swift */,
+				E29A6F83E6202107E4D69349 /* RecipeListView.swift */,
+			);
+			path = Recipes;
+			sourceTree = "<group>";
+		};
+		65CB210273E0F491C66A1A45 = {
+			isa = PBXGroup;
+			children = (
+				FFECB2C8FCA28D622B46B43C /* MealStack */,
+				22F77B7F0DBCC183771090A0 /* MealStackTests */,
+				E8907DAFF37FE01AC41DB01C /* MealStackUITests */,
+				B56E52BB4C4703F8BB8E9C19 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A0BBCBF943A87EFD34B121B4 /* Grocery */ = {
+			isa = PBXGroup;
+			children = (
+				9957343E7D48FB0965718134 /* GroceryListView.swift */,
+			);
+			path = Grocery;
+			sourceTree = "<group>";
+		};
+		B56E52BB4C4703F8BB8E9C19 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				889B88D33C1A3B093E9E2031 /* MealStack.app */,
+				55DBE5AA7336DACA318F4F1C /* MealStackTests.xctest */,
+				6E3FEEFA9F96FC6E12D2EF35 /* MealStackUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DDB4AEDF517F970CBF623099 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E8070C9212CB0F0419C2884F /* ContentView.swift */,
+				593A75ED92CA541A504031C3 /* RootView.swift */,
+				A0BBCBF943A87EFD34B121B4 /* Grocery */,
+				5383E54AEDC94916A42A21E1 /* Pantry */,
+				4C95ADE786F8C444D76B2452 /* Planner */,
+				5A63D72EC8A1DF29FFB466CC /* Recipes */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E8907DAFF37FE01AC41DB01C /* MealStackUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F5EFF05FA9E81C30CA538A81 /* ScreenshotTour.swift */,
+				798CD1EE38E631652CD43E74 /* SmokeUITests.swift */,
+			);
+			path = MealStackUITests;
+			sourceTree = "<group>";
+		};
+		FFECB2C8FCA28D622B46B43C /* MealStack */ = {
+			isa = PBXGroup;
+			children = (
+				B4D713A0B0E0A8FD58D0F3AB /* Assets.xcassets */,
+				E20555E7C1A2F2084B943937 /* MealStackApp.swift */,
+				20A6961D88D9529FB72D2E3C /* Models */,
+				4D2C1C85062EB30A9F0B7C34 /* Support */,
+				DDB4AEDF517F970CBF623099 /* Views */,
+			);
+			path = MealStack;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0B8950A33B41333876C53F4B /* MealStack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D19FD5AC8FBEA3D295C3C835 /* Build configuration list for PBXNativeTarget "MealStack" */;
+			buildPhases = (
+				13DE8EEBDDE4E3EF124E92EE /* Sources */,
+				D715ED2BA9B1C1C37D324C06 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MealStack;
+			packageProductDependencies = (
+			);
+			productName = MealStack;
+			productReference = 889B88D33C1A3B093E9E2031 /* MealStack.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23FF943517548ECEF9686D3C /* MealStackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E7BC490DB48E795463D192B /* Build configuration list for PBXNativeTarget "MealStackTests" */;
+			buildPhases = (
+				06E77BBCFAFBE93E0178B6F9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A63C12A680E25815B4773B9E /* PBXTargetDependency */,
+			);
+			name = MealStackTests;
+			packageProductDependencies = (
+			);
+			productName = MealStackTests;
+			productReference = 55DBE5AA7336DACA318F4F1C /* MealStackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3C519CE330BA4FA74BC9346C /* MealStackUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8AD3437439E49E765D540FDF /* Build configuration list for PBXNativeTarget "MealStackUITests" */;
+			buildPhases = (
+				DC0EE92DE922FD89ACCD1FD9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				118563A8000633D3F0BAABDD /* PBXTargetDependency */,
+			);
+			name = MealStackUITests;
+			packageProductDependencies = (
+			);
+			productName = MealStackUITests;
+			productReference = 6E3FEEFA9F96FC6E12D2EF35 /* MealStackUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7D2CC15015F738FEF04E8597 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0B8950A33B41333876C53F4B = {
+						ProvisioningStyle = Automatic;
+					};
+					23FF943517548ECEF9686D3C = {
+						ProvisioningStyle = Automatic;
+					};
+					3C519CE330BA4FA74BC9346C = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 0B8950A33B41333876C53F4B;
+					};
+				};
+			};
+			buildConfigurationList = 9FDC4FD03BE0CA69C14ACAA9 /* Build configuration list for PBXProject "MealStack" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 65CB210273E0F491C66A1A45;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B56E52BB4C4703F8BB8E9C19 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0B8950A33B41333876C53F4B /* MealStack */,
+				23FF943517548ECEF9686D3C /* MealStackTests */,
+				3C519CE330BA4FA74BC9346C /* MealStackUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D715ED2BA9B1C1C37D324C06 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08F06AF4325CB7FE51941A39 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		06E77BBCFAFBE93E0178B6F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09FC4DA4FAF85959143EAB96 /* GroceryEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13DE8EEBDDE4E3EF124E92EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA74EFF7BFDEA5CFEC5311C6 /* ContentView.swift in Sources */,
+				2C557082E85A6385E5C5D232 /* CookingModeView.swift in Sources */,
+				BC7B0E7A11AB40DAD22F3EEC /* GroceryEngine.swift in Sources */,
+				335BDB2EDB304D0DBCCAA8BD /* GroceryListView.swift in Sources */,
+				090B0326117F3B53ED986983 /* MealReminders.swift in Sources */,
+				B1180AA7EB1073DF3C7F99A6 /* MealStackApp.swift in Sources */,
+				3149CFBC7D7E88E701E2577F /* Models.swift in Sources */,
+				71065BB5FA1F0A7B48688E0F /* PantryView.swift in Sources */,
+				DD7CA53F8A54B3D31377DEE8 /* PlannerView.swift in Sources */,
+				0D1802774DCCE9673030078B /* RecipeDetailView.swift in Sources */,
+				F844002EF63BC020E00AE987 /* RecipeFormView.swift in Sources */,
+				87575CAB176920368FA51F7D /* RecipeListView.swift in Sources */,
+				79FB2468683EA356585B3B64 /* RootView.swift in Sources */,
+				CE176D1A69CC3B1DA2920DFF /* SeedData.swift in Sources */,
+				69EC80D821BA7217307FA6FA /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC0EE92DE922FD89ACCD1FD9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E1FA964194A8DFF14A4B8E5 /* ScreenshotTour.swift in Sources */,
+				D03087577A7575910733C632 /* SmokeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		118563A8000633D3F0BAABDD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0B8950A33B41333876C53F4B /* MealStack */;
+			targetProxy = 792E84CC2AEE865ACB346D5C /* PBXContainerItemProxy */;
+		};
+		A63C12A680E25815B4773B9E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0B8950A33B41333876C53F4B /* MealStack */;
+			targetProxy = F4E29636249DEA62FCBAA007 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0561711A3528EF55E40197EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4313579235B1580879C30FE7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.MealStackUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MealStack;
+			};
+			name = Release;
+		};
+		86518657C3E90809F529A8CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9D262BD26FA120ABB6B44B28 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.MealStackTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MealStack.app/MealStack";
+			};
+			name = Release;
+		};
+		B0B307CAE064B19EC7B2E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.MealStackTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MealStack.app/MealStack";
+			};
+			name = Debug;
+		};
+		C295C49BF00C439CB6FF2D86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.MealStackUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MealStack;
+			};
+			name = Debug;
+		};
+		C6C113C5B2921EF340FF1019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.mealstack;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FE76852DEA0EE400C07DBC20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.mealstack;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E7BC490DB48E795463D192B /* Build configuration list for PBXNativeTarget "MealStackTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0B307CAE064B19EC7B2E9CD /* Debug */,
+				9D262BD26FA120ABB6B44B28 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8AD3437439E49E765D540FDF /* Build configuration list for PBXNativeTarget "MealStackUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C295C49BF00C439CB6FF2D86 /* Debug */,
+				4313579235B1580879C30FE7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9FDC4FD03BE0CA69C14ACAA9 /* Build configuration list for PBXProject "MealStack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				86518657C3E90809F529A8CB /* Debug */,
+				0561711A3528EF55E40197EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D19FD5AC8FBEA3D295C3C835 /* Build configuration list for PBXNativeTarget "MealStack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE76852DEA0EE400C07DBC20 /* Debug */,
+				C6C113C5B2921EF340FF1019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7D2CC15015F738FEF04E8597 /* Project object */;
+}
